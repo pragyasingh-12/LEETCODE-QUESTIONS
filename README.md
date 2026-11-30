@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0912-sort-an-array) |
+| [0941-valid-mountain-array](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/1207-unique-number-of-occurrences) |
