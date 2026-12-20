@@ -276,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0042-trapping-rain-water) |
 | [0682-baseball-game](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0735-asteroid-collision) |
@@ -461,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0067-add-binary) |
@@ -656,4 +658,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0881-boats-to-save-people) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
