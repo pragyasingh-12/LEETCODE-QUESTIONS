@@ -491,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2129-capitalize-the-title](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/2129-capitalize-the-title) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
+| [3110-score-of-a-string](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3110-score-of-a-string) |
 ## Brainteaser
 |  |
 | ------- |
