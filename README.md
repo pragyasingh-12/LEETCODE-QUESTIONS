@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3668-restore-finishing-order) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3866-first-unique-even-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3895-count-digit-appearances) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3074-apple-redistribution-into-boxes](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3074-apple-redistribution-into-boxes) |
 | [3467-transform-array-by-parity](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3467-transform-array-by-parity) |
+| [3842-toggle-light-bulbs](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2549-count-distinct-numbers-on-board](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/2549-count-distinct-numbers-on-board) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3668-restore-finishing-order](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3668-restore-finishing-order) |
+| [3842-toggle-light-bulbs](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3866-first-unique-even-element) |
 | [3945-digit-frequency-score](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3945-digit-frequency-score) |
 ## Prefix Sum
@@ -382,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2974-minimum-number-game](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/2974-minimum-number-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3498-reverse-degree-of-a-string) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3726-remove-zeros-in-decimal-representation) |
+| [3842-toggle-light-bulbs](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/pragyasingh-12/LEETCODE-QUESTIONS/tree/master/3959-check-good-integer) |
 ## Math
